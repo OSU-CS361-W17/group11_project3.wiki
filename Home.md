@@ -14,4 +14,8 @@
 
 ## #UML Diagrams
 
-Sequence Diagram: http://imgur.com/S5hr3Ly
+### Sequence Diagram: 
+http://imgur.com/S5hr3Ly
+
+### Expected Class Structure: 
+[[https://github.com/OSU-CS361-W17/group11_project3/blob/master/CS361_ClassUML.png]]
