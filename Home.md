@@ -22,3 +22,5 @@ http://imgur.com/a/RwW7M
 
 ### Expected Class Structure: 
 [[https://github.com/OSU-CS361-W17/group11_project3/blob/master/CS361_ClassUML.png]]
+### Final Class Structure:
+[[https://github.com/OSU-CS361-W17/group11_project3/blob/master/Final%20UML%20Diagram.png]]
