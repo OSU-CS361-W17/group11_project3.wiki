@@ -1,4 +1,4 @@
-# **Welcome to the group11_project3 wiki!**
+**Welcome to the group11_project3 wiki!**
 
 ## #User Stories
 ### User Story 1:
